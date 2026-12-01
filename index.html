@@ -444,7 +444,7 @@ td:first-child { white-space: nowrap; color: var(--accent); }
       <div><h1>居家训练与饮食学习册</h1><p>看懂动作，也把每天的饭安排好。</p></div>
     </div>
     <div class="header-actions">
-      <a class="header-link" id="overview-link" href="#overview">训练总表</a>
+      <a class="header-link" id="overview-link" href="#morning-plan">晨练与打卡</a>
       <button type="button" class="button" id="print"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-printer"/></svg>打印要点与训练表</button>
     </div>
   </div>
@@ -518,8 +518,20 @@ td:first-child { white-space: nowrap; color: var(--accent); }
     </article>
 
     <div class="resources">
+      <section class="resource" id="morning-plan" style="padding:1.25rem">
+        <h2>隔天全身练</h2>
+        <p>每次选一套，A、B 交替。先热身 5 分钟，每组休息 60–90 秒。早上留 30–45 分钟，一次练完即可。</p>
+        <h3>A 日 · 深蹲、卧推与划船</h3>
+        <ul><li>徒手深蹲　2 组 × 8 次，适应后可胸前抱哑铃</li><li>哑铃地板卧推　每手 1 公斤，2 组 × 8 次</li><li>单臂划船　2 公斤，每侧 2 组 × 8 次</li><li>仰卧卷腹　徒手，1 组 × 8 次</li></ul>
+        <h3>B 日 · 硬拉、推举与单腿训练</h3>
+        <ul><li>哑铃罗马尼亚硬拉　每手 2 公斤，2 组 × 8 次</li><li>哑铃肩推　每手 1 公斤，2 组 × 8 次</li><li>原地分腿蹲　徒手，每侧 1 组 × 6 次</li><li>单臂划船　2 公斤，每侧 2 组 × 8 次</li></ul>
+        <p><strong>卷腹做法</strong>　仰卧屈膝，脚掌踩地，双手轻放胸前。呼气让肩胛骨微微离地，吸气慢慢放回，腰背贴垫，颈部放松。</p>
+        <p>重量为起步试重，含哑铃杆。初次可每个动作先做 1 组，以自然呼吸、还能规范做约 3 次为准。早上时间紧就做当天前两项，晚上热身后接着做后两项。</p>
+        <button type="button" data-checkin="A">完成 A 日打卡</button> <button type="button" data-checkin="B">完成 B 日打卡</button>
+        <p id="daily-checkins" aria-live="polite"></p>
+      </section>
       <details class="resource" id="overview">
-        <summary><div><div class="resource-title">前两周与后续训练总表</div><div class="resource-subtitle">对照 A / B 动作、重量与次数</div></div><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-down"/></svg></summary>
+        <summary><div><div class="resource-title">其他起步安排与各动作参考</div><div class="resource-subtitle">对照 A / B 动作、重量与次数</div></div><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-down"/></svg></summary>
         <div class="resource-body"><p>每周先安排 2 次、隔天进行，一次 A、一次 B。每个动作先 1 组，适应后再做 2 组。前两周不追力竭，结束时仍能规范完成约 3–4 次。是否增加到每周 3 次及原计划组数，取决于训练后的恢复与医嘱，不按日历强行升级。</p>
           <div class="table-wrap"><table><caption class="sr-only">各动作的试重、起步量、原计划与呼吸提示</caption><thead><tr><th scope="col">训练</th><th scope="col">动作</th><th scope="col">试重参考</th><th scope="col">前两周</th><th scope="col">后续原计划</th><th scope="col">呼吸提示</th></tr></thead><tbody><tr><td>A</td><td>高脚杯深蹲</td><td>先徒手；再试单只 2–4 kg，双手抱住</td><td>1–2 组 × 8 次</td><td>3 组 × 8–15 次</td><td>下蹲吸气，站起呼气</td></tr><tr><td>A</td><td>哑铃地板卧推</td><td>每只 1–2 kg 起试；轻松且稳定再试 3–4 kg</td><td>1–2 组 × 8 次</td><td>3 组 × 8–15 次</td><td>下放吸气，推起呼气</td></tr><tr><td>A/B</td><td>单臂哑铃划船</td><td>单只 2–4 kg 起试</td><td>1–2 组 × 每侧 8 次</td><td>3 组 × 每侧 10–15 次</td><td>向后拉呼气，下放吸气</td></tr><tr><td>A</td><td>哑铃罗马尼亚硬拉</td><td>先徒手髋折叠；再试每只 2–4 kg</td><td>1–2 组 × 8 次</td><td>2 组 × 8–15 次</td><td>髋后移下放时吸气，站起时呼气</td></tr><tr><td>A</td><td>哑铃侧平举</td><td>每只 0.5–1 kg；空手或水瓶也可先学</td><td>1–2 组 × 10 次</td><td>2 组 × 12–20 次</td><td>抬起呼气，落下吸气</td></tr><tr><td>A</td><td>死虫式</td><td>徒手，不加哑铃</td><td>1–2 组 × 每侧 4–6 次</td><td>2 组 × 每侧 6–10 次</td><td>伸出对侧手脚时缓慢呼气，收回时吸气</td></tr><tr><td>B</td><td>原地分腿蹲</td><td>前两周先徒手，可扶可靠支撑面</td><td>1–2 组 × 每侧 6–8 次</td><td>3 组 × 每侧 8–12 次</td><td>下降吸气，起身呼气</td></tr><tr><td>B</td><td>俯卧撑</td><td>徒手；先用稳固台面做上斜版</td><td>1–2 组 × 6–8 次</td><td>3 组 × 6–15 次</td><td>下降吸气，推起呼气</td></tr><tr><td>B</td><td>臀桥</td><td>先徒手；后续再考虑髋上加 2–4 kg</td><td>1–2 组 × 10 次</td><td>2 组 × 10–20 次</td><td>抬髋呼气，下放吸气</td></tr><tr><td>B</td><td>哑铃肩推</td><td>每只 1–2 kg 起试</td><td>1–2 组 × 8 次</td><td>2 组 × 8–12 次</td><td>推起呼气，下放吸气</td></tr><tr><td>B</td><td>侧平板（屈膝版）</td><td>徒手，从屈膝版开始</td><td>1–2 组 × 每侧 10–15 秒</td><td>2 组 × 每侧 15–30 秒</td><td>保持期间持续自然呼吸，不憋气</td></tr></tbody></table></div>
           <div class="overview-mobile"><section class="overview-item"><h3>高脚杯深蹲<span>A 训练</span></h3><dl><dt>试重参考</dt><dd>先徒手；再试单只 2–4 kg，双手抱住</dd><dt>前两周</dt><dd>1–2 组 × 8 次</dd><dt>后续原计划</dt><dd>3 组 × 8–15 次</dd><dt>呼吸提示</dt><dd>下蹲吸气，站起呼气</dd></dl></section><section class="overview-item"><h3>哑铃地板卧推<span>A 训练</span></h3><dl><dt>试重参考</dt><dd>每只 1–2 kg 起试；轻松且稳定再试 3–4 kg</dd><dt>前两周</dt><dd>1–2 组 × 8 次</dd><dt>后续原计划</dt><dd>3 组 × 8–15 次</dd><dt>呼吸提示</dt><dd>下放吸气，推起呼气</dd></dl></section><section class="overview-item"><h3>单臂哑铃划船<span>A/B 训练</span></h3><dl><dt>试重参考</dt><dd>单只 2–4 kg 起试</dd><dt>前两周</dt><dd>1–2 组 × 每侧 8 次</dd><dt>后续原计划</dt><dd>3 组 × 每侧 10–15 次</dd><dt>呼吸提示</dt><dd>向后拉呼气，下放吸气</dd></dl></section><section class="overview-item"><h3>哑铃罗马尼亚硬拉<span>A 训练</span></h3><dl><dt>试重参考</dt><dd>先徒手髋折叠；再试每只 2–4 kg</dd><dt>前两周</dt><dd>1–2 组 × 8 次</dd><dt>后续原计划</dt><dd>2 组 × 8–15 次</dd><dt>呼吸提示</dt><dd>髋后移下放时吸气，站起时呼气</dd></dl></section><section class="overview-item"><h3>哑铃侧平举<span>A 训练</span></h3><dl><dt>试重参考</dt><dd>每只 0.5–1 kg；空手或水瓶也可先学</dd><dt>前两周</dt><dd>1–2 组 × 10 次</dd><dt>后续原计划</dt><dd>2 组 × 12–20 次</dd><dt>呼吸提示</dt><dd>抬起呼气，落下吸气</dd></dl></section><section class="overview-item"><h3>死虫式<span>A 训练</span></h3><dl><dt>试重参考</dt><dd>徒手，不加哑铃</dd><dt>前两周</dt><dd>1–2 组 × 每侧 4–6 次</dd><dt>后续原计划</dt><dd>2 组 × 每侧 6–10 次</dd><dt>呼吸提示</dt><dd>伸出对侧手脚时缓慢呼气，收回时吸气</dd></dl></section><section class="overview-item"><h3>原地分腿蹲<span>B 训练</span></h3><dl><dt>试重参考</dt><dd>前两周先徒手，可扶可靠支撑面</dd><dt>前两周</dt><dd>1–2 组 × 每侧 6–8 次</dd><dt>后续原计划</dt><dd>3 组 × 每侧 8–12 次</dd><dt>呼吸提示</dt><dd>下降吸气，起身呼气</dd></dl></section><section class="overview-item"><h3>俯卧撑<span>B 训练</span></h3><dl><dt>试重参考</dt><dd>徒手；先用稳固台面做上斜版</dd><dt>前两周</dt><dd>1–2 组 × 6–8 次</dd><dt>后续原计划</dt><dd>3 组 × 6–15 次</dd><dt>呼吸提示</dt><dd>下降吸气，推起呼气</dd></dl></section><section class="overview-item"><h3>臀桥<span>B 训练</span></h3><dl><dt>试重参考</dt><dd>先徒手；后续再考虑髋上加 2–4 kg</dd><dt>前两周</dt><dd>1–2 组 × 10 次</dd><dt>后续原计划</dt><dd>2 组 × 10–20 次</dd><dt>呼吸提示</dt><dd>抬髋呼气，下放吸气</dd></dl></section><section class="overview-item"><h3>哑铃肩推<span>B 训练</span></h3><dl><dt>试重参考</dt><dd>每只 1–2 kg 起试</dd><dt>前两周</dt><dd>1–2 组 × 8 次</dd><dt>后续原计划</dt><dd>2 组 × 8–12 次</dd><dt>呼吸提示</dt><dd>推起呼气，下放吸气</dd></dl></section><section class="overview-item"><h3>侧平板（屈膝版）<span>B 训练</span></h3><dl><dt>试重参考</dt><dd>徒手，从屈膝版开始</dd><dt>前两周</dt><dd>1–2 组 × 每侧 10–15 秒</dd><dt>后续原计划</dt><dd>2 组 × 每侧 15–30 秒</dd><dt>呼吸提示</dt><dd>保持期间持续自然呼吸，不憋气</dd></dl></section></div>
@@ -1637,5 +1649,27 @@ window.GuideLearning = {open(id) { document.querySelector('[data-section="exerci
 })();
 </script>
 <script></script>
-</body>
+<script>
+(() => {
+  const key = 'guide-daily-checkins-v1';
+  const status = document.getElementById('daily-checkins');
+  function render(group) {
+    try {
+      const days = JSON.parse(localStorage.getItem(key) || '{}');
+      const now = new Date();
+      const today = [now.getFullYear(), String(now.getMonth()+1).padStart(2,'0'), String(now.getDate()).padStart(2,'0')].join('-');
+      if (group) {
+        days[today] = group;
+        localStorage.setItem(key, JSON.stringify(days));
+      }
+      const recent = Object.keys(days).sort().reverse().slice(0,7);
+      status.textContent = recent.length ? '最近打卡　' + recent.map(day => day + ' · ' + days[day]).join(' ／ ') : '完成整套后打卡，记录保存在当前浏览器。';
+    } catch {
+      status.textContent = '当前浏览器无法读取或保存打卡记录。';
+    }
+  }
+  document.querySelectorAll('[data-checkin]').forEach(button => button.addEventListener('click', () => render(button.dataset.checkin)));
+  render();
+})();
+</script></body>
 </html>

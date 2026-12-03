@@ -503,16 +503,16 @@ td:first-child { white-space: nowrap; color: var(--accent); }
   <main>
     <section id="morning-plan" aria-labelledby="morning-title" class="morning">
       <header class="morning-intro"><div><h2 id="morning-title">隔天晨练</h2>
-        <p>杠铃一根 · 瑜伽垫一张</p></div><span class="morning-time">预留 30–45 分钟</span></header>
+        <p>可调哑铃一对（每只最高 10 kg，可连接成杠铃） · 瑜伽垫 · 弹力带</p></div><span class="morning-time">预留 30–45 分钟</span></header>
       <p class="morning-rhythm">A、B 隔天轮换，每周自然落在 3–4 次。热身 5 分钟，初次每项先做 1 组，组间休息 60–120 秒，可按恢复情况延长。早上时间紧，前两项早上做，剩余动作晚上重新热身后完成。</p>
       <div class="morning-days">
         <section class="morning-day"><h3>A 日 <span>深蹲与卷腹</span></h3><ul class="plan-exercises" data-routine="A"></ul><button type="button" data-checkin="A">完成 A 日打卡</button></section>
         <section class="morning-day"><h3>B 日 <span>臀桥与躯干稳定</span></h3><ul class="plan-exercises" data-routine="B"></ul><button type="button" data-checkin="B">完成 B 日打卡</button></section>
       </div>
       <p id="daily-checkins" aria-live="polite"></p>
-      <details class="bar-settings"><summary>杠铃划船设置 <span id="bar-summary"></span></summary>
-        <p>划船补充背部拉的训练。先<a href="#barbell-row" data-lesson-link>看 75 秒示范</a>。能独立起杠、放回，稳定做 8 次且还留约 3 次余力，再把这项加入 A、B 日。最轻的杠仍吃力，就先练上面的徒手动作。</p>
-        <form id="bar-form"><label>实际总重（kg，含杆和两端配重）<input id="bar-kg" type="number" min="0.01" max="100" step="0.01" inputmode="decimal" required></label>
+      <details class="bar-settings"><summary>划船设置 <span id="bar-summary"></span></summary>
+        <p>划船补充背部拉的训练。先看<a href="#double-row" data-lesson-link>双哑铃示范（78 秒）</a>或<a href="#barbell-row" data-lesson-link>组合杠铃示范（75 秒）</a>。能独立起杠、放回，稳定做 8 次且还留约 3 次余力，再把这项加入 A、B 日。最轻的杠仍吃力，就先练上面的徒手动作。</p>
+        <form id="bar-form"><label>器材<select id="row-mode"><option value="double-row">两只哑铃</option><option value="barbell-row">组合杠铃</option></select></label><label><span id="row-unit">每只哑铃实重（kg）</span><input id="bar-kg" type="number" min="0.01" max="100" step="0.01" inputmode="decimal" required></label>
           <button class="button" id="bar-save">加入划船</button><button class="button" type="button" id="bar-clear" hidden>移出计划</button></form>
         <p id="bar-status" aria-live="polite"></p>
       </details>
@@ -568,9 +568,9 @@ td:first-child { white-space: nowrap; color: var(--accent); }
     <div class="resources">
       <details class="resource" id="overview">
         <summary><div><div class="resource-title">动作参考表</div><div class="resource-subtitle">对照 A / B 动作、重量与次数</div></div><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-down"/></svg></summary>
-        <div class="resource-body"><p>按晨练表隔天轮换，适应后逐项增加。杠铃划船需自行启用。</p>
-          <div class="table-wrap"><table><caption class="sr-only">各动作的试重、起步量、原计划与呼吸提示</caption><thead><tr><th scope="col">训练</th><th scope="col">动作</th><th scope="col">试重参考</th><th scope="col">前两周</th><th scope="col">后续原计划</th><th scope="col">呼吸提示</th></tr></thead><tbody><tr><td>A</td><td>徒手深蹲</td><td>徒手</td><td>1–2 组 × 8 次</td><td>熟练后可做 2 组 × 10–12 次</td><td>下蹲吸气，站起呼气</td></tr><tr><td>A/B</td><td>俯卧撑</td><td>徒手，可双膝着垫</td><td>1–2 组 × 6–8 次</td><td>稳定后做 2 组 × 8–12 次</td><td>下降吸气，推起呼气</td></tr><tr><td>A/B</td><td>杠铃俯身划船</td><td>填入能控制的实重（含杆、固定件和两端配重）</td><td>1 组 × 8 次</td><td>动作稳定后可做 2 组 × 8 次</td><td>拉向腹部时呼气，放下时吸气</td></tr><tr><td>A</td><td>仰卧卷腹</td><td>徒手</td><td>1 组 × 8 次</td><td>动作稳定后可增加到 1 组 × 10–12 次</td><td>卷起时呼气，缓慢放回时吸气</td></tr><tr><td>B</td><td>臀桥</td><td>徒手，双脚踩地</td><td>1–2 组 × 10 次</td><td>2 组 × 10–20 次</td><td>抬髋呼气，下放吸气</td></tr><tr><td>B</td><td>死虫式</td><td>徒手，不加哑铃</td><td>1–2 组 × 每侧 4–6 次</td><td>2 组 × 每侧 6–10 次</td><td>伸出对侧手脚时缓慢呼气，收回时吸气</td></tr></tbody></table></div>
-          <div class="overview-mobile"><section class="overview-item"><h3>徒手深蹲<span>A 训练</span></h3><dl><dt>试重参考</dt><dd>徒手</dd><dt>前两周</dt><dd>1–2 组 × 8 次</dd><dt>后续原计划</dt><dd>熟练后可做 2 组 × 10–12 次</dd><dt>呼吸提示</dt><dd>下蹲吸气，站起呼气</dd></dl></section><section class="overview-item"><h3>俯卧撑<span>A/B 训练</span></h3><dl><dt>试重参考</dt><dd>徒手，可双膝着垫</dd><dt>前两周</dt><dd>1–2 组 × 6–8 次</dd><dt>后续原计划</dt><dd>稳定后做 2 组 × 8–12 次</dd><dt>呼吸提示</dt><dd>下降吸气，推起呼气</dd></dl></section><section class="overview-item"><h3>杠铃俯身划船<span>A/B 训练</span></h3><dl><dt>试重参考</dt><dd>填入能控制的实重（含杆、固定件和两端配重）</dd><dt>前两周</dt><dd>1 组 × 8 次</dd><dt>后续原计划</dt><dd>动作稳定后可做 2 组 × 8 次</dd><dt>呼吸提示</dt><dd>拉向腹部时呼气，放下时吸气</dd></dl></section><section class="overview-item"><h3>仰卧卷腹<span>A 训练</span></h3><dl><dt>试重参考</dt><dd>徒手</dd><dt>前两周</dt><dd>1 组 × 8 次</dd><dt>后续原计划</dt><dd>动作稳定后可增加到 1 组 × 10–12 次</dd><dt>呼吸提示</dt><dd>卷起时呼气，缓慢放回时吸气</dd></dl></section><section class="overview-item"><h3>臀桥<span>B 训练</span></h3><dl><dt>试重参考</dt><dd>徒手，双脚踩地</dd><dt>前两周</dt><dd>1–2 组 × 10 次</dd><dt>后续原计划</dt><dd>2 组 × 10–20 次</dd><dt>呼吸提示</dt><dd>抬髋呼气，下放吸气</dd></dl></section><section class="overview-item"><h3>死虫式<span>B 训练</span></h3><dl><dt>试重参考</dt><dd>徒手，不加哑铃</dd><dt>前两周</dt><dd>1–2 组 × 每侧 4–6 次</dd><dt>后续原计划</dt><dd>2 组 × 每侧 6–10 次</dd><dt>呼吸提示</dt><dd>伸出对侧手脚时缓慢呼气，收回时吸气</dd></dl></section></div>
+        <div class="resource-body"><p>按晨练表隔天轮换，适应后逐项增加。两种划船选一项启用。</p>
+          <div class="table-wrap"><table><caption class="sr-only">各动作的试重、起步量、原计划与呼吸提示</caption><thead><tr><th scope="col">训练</th><th scope="col">动作</th><th scope="col">试重参考</th><th scope="col">前两周</th><th scope="col">后续原计划</th><th scope="col">呼吸提示</th></tr></thead><tbody><tr><td>A</td><td>徒手深蹲</td><td>徒手</td><td>1–2 组 × 8 次</td><td>熟练后可做 2 组 × 10–12 次</td><td>下蹲吸气，站起呼气</td></tr><tr><td>A/B</td><td>俯卧撑</td><td>徒手，可双膝着垫</td><td>1–2 组 × 6–8 次</td><td>稳定后做 2 组 × 8–12 次</td><td>下降吸气，推起呼气</td></tr><tr><td>A/B</td><td>双哑铃俯身划船</td><td>从每只最轻可用重量试起</td><td>1 组 × 8 次</td><td>动作稳定后做 2 组 × 8 次</td><td>拉起时呼气，放下时吸气</td></tr><tr><td>A/B</td><td>杠铃俯身划船</td><td>填入能控制的实重（含杆、固定件和两端配重）</td><td>1 组 × 8 次</td><td>动作稳定后可做 2 组 × 8 次</td><td>拉向腹部时呼气，放下时吸气</td></tr><tr><td>A</td><td>仰卧卷腹</td><td>徒手</td><td>1 组 × 8 次</td><td>动作稳定后可增加到 1 组 × 10–12 次</td><td>卷起时呼气，缓慢放回时吸气</td></tr><tr><td>B</td><td>臀桥</td><td>徒手，双脚踩地</td><td>1–2 组 × 10 次</td><td>2 组 × 10–20 次</td><td>抬髋呼气，下放吸气</td></tr><tr><td>B</td><td>死虫式</td><td>徒手，不加哑铃</td><td>1–2 组 × 每侧 4–6 次</td><td>2 组 × 每侧 6–10 次</td><td>伸出对侧手脚时缓慢呼气，收回时吸气</td></tr></tbody></table></div>
+          <div class="overview-mobile"><section class="overview-item"><h3>徒手深蹲<span>A 训练</span></h3><dl><dt>试重参考</dt><dd>徒手</dd><dt>前两周</dt><dd>1–2 组 × 8 次</dd><dt>后续原计划</dt><dd>熟练后可做 2 组 × 10–12 次</dd><dt>呼吸提示</dt><dd>下蹲吸气，站起呼气</dd></dl></section><section class="overview-item"><h3>俯卧撑<span>A/B 训练</span></h3><dl><dt>试重参考</dt><dd>徒手，可双膝着垫</dd><dt>前两周</dt><dd>1–2 组 × 6–8 次</dd><dt>后续原计划</dt><dd>稳定后做 2 组 × 8–12 次</dd><dt>呼吸提示</dt><dd>下降吸气，推起呼气</dd></dl></section><section class="overview-item"><h3>双哑铃俯身划船<span>A/B 训练</span></h3><dl><dt>试重参考</dt><dd>从每只最轻可用重量试起</dd><dt>前两周</dt><dd>1 组 × 8 次</dd><dt>后续原计划</dt><dd>动作稳定后做 2 组 × 8 次</dd><dt>呼吸提示</dt><dd>拉起时呼气，放下时吸气</dd></dl></section><section class="overview-item"><h3>杠铃俯身划船<span>A/B 训练</span></h3><dl><dt>试重参考</dt><dd>填入能控制的实重（含杆、固定件和两端配重）</dd><dt>前两周</dt><dd>1 组 × 8 次</dd><dt>后续原计划</dt><dd>动作稳定后可做 2 组 × 8 次</dd><dt>呼吸提示</dt><dd>拉向腹部时呼气，放下时吸气</dd></dl></section><section class="overview-item"><h3>仰卧卷腹<span>A 训练</span></h3><dl><dt>试重参考</dt><dd>徒手</dd><dt>前两周</dt><dd>1 组 × 8 次</dd><dt>后续原计划</dt><dd>动作稳定后可增加到 1 组 × 10–12 次</dd><dt>呼吸提示</dt><dd>卷起时呼气，缓慢放回时吸气</dd></dl></section><section class="overview-item"><h3>臀桥<span>B 训练</span></h3><dl><dt>试重参考</dt><dd>徒手，双脚踩地</dd><dt>前两周</dt><dd>1–2 组 × 10 次</dd><dt>后续原计划</dt><dd>2 组 × 10–20 次</dd><dt>呼吸提示</dt><dd>抬髋呼气，下放吸气</dd></dl></section><section class="overview-item"><h3>死虫式<span>B 训练</span></h3><dl><dt>试重参考</dt><dd>徒手，不加哑铃</dd><dt>前两周</dt><dd>1–2 组 × 每侧 4–6 次</dd><dt>后续原计划</dt><dd>2 组 × 每侧 6–10 次</dd><dt>呼吸提示</dt><dd>伸出对侧手脚时缓慢呼气，收回时吸气</dd></dl></section></div>
         </div>
       </details>
       <details class="resource" id="weight-guide">
@@ -638,7 +638,7 @@ td:first-child { white-space: nowrap; color: var(--accent); }
 </section>
 
 
-<script id="data" type="application/json">[{"id": "bodyweight-squat", "name": "徒手深蹲", "onlineOnly": true, "group": "A", "english": "Bodyweight squat", "muscles": "大腿前侧、臀部", "load": "徒手", "start": "1–2 组 × 8 次", "plan": "熟练后可做 2 组 × 10–12 次", "breath": "下蹲吸气，站起呼气", "tempo": "下蹲约 2 秒，站起约 1–2 秒", "cues": ["双脚约肩宽，脚尖自然略朝外，全脚掌踩稳。", "屈髋屈膝向下坐，膝盖沿脚尖方向移动。", "在脚跟接地、身体稳定的范围内下蹲，再蹬地站起。"], "mistake": "脚跟抬起、膝盖内扣、借弹力快速起身。", "domestic": {"platform": "B站", "videoId": "BV1Y24y1a7fB", "duration": 169, "aspectRatio": "16 / 9", "credit": "Summer喻_", "title": "自重深蹲", "note": "参考徒手蹲起的路径和站姿，按晨练表做组数，蹲到脚跟能踩稳的深度。", "page": "https://www.bilibili.com/video/BV1Y24y1a7fB/", "embed": "https://player.bilibili.com/player.html?bvid=BV1Y24y1a7fB&page=1&autoplay=0"}, "note": "参考徒手蹲起的路径和站姿，按晨练表做组数，蹲到脚跟能踩稳的深度。", "morning": {"required": [], "sets": 2, "reps": 8}}, {"id": "pushup", "name": "俯卧撑", "source": "Parker Racquet Club / Evolution Physical Therapy", "unavailable_source": {"url": "https://experiencelife.lifetime.life/wp-content/uploads/2025/05/pushup-ja25.mp4", "reason": "HTTP 403"}, "status": "downloaded", "bytes": 8649640, "duration": 14.160015, "width": 960, "height": 540, "codec": "h264", "conversion": "H.264 MP4, max 960x720; audio removed; no motion edits", "group": "A/B", "english": "Push-up", "muscles": "胸部、肱三头肌、躯干稳定", "load": "徒手，可双膝着垫", "start": "1–2 组 × 6–8 次", "plan": "稳定后做 2 组 × 8–12 次", "breath": "下降吸气，推起呼气", "tempo": "下降约 2 秒，推起约 1–2 秒", "cues": ["双手略宽于肩，头、躯干和腿保持一条稳定直线。", "肘斜向后弯曲，身体整体下降，不用下巴去够地。", "身体整体推回。标准版太难时双膝着垫，让膝、髋、肩保持一线。"], "mistake": "腰下塌、臀部先起、肘完全向两边张开、做到动作散架。", "note": "本地片示范地面俯卧撑。起步时可以双膝着垫，从膝到肩保持一线。", "domestic": {"platform": "B站", "videoId": "BV1sM41197pk", "duration": 63, "aspectRatio": "16 / 9", "credit": "自律研哥哥", "title": "新手进阶俯卧撑保姆级教学", "note": "视频讲解地面俯卧撑。需要降低难度时双膝着垫，让膝、髋和肩保持一线，随推起呼气。", "page": "https://www.bilibili.com/video/BV1sM41197pk/", "embed": "https://player.bilibili.com/player.html?bvid=BV1sM41197pk&page=1&autoplay=0", "verifiedOn": "2026-10-31"}, "morning": {"required": ["瑜伽垫"], "sets": 2, "reps": 6}}, {"id": "barbell-row", "name": "杠铃俯身划船", "onlineOnly": true, "group": "A/B", "english": "Barbell bent-over row", "muscles": "上背、背阔肌、肱二头肌", "load": "填入能控制的实重（含杆、固定件和两端配重）", "start": "1 组 × 8 次", "plan": "动作稳定后可做 2 组 × 8 次", "breath": "拉向腹部时呼气，放下时吸气", "tempo": "拉起约 1 秒，控制下放约 2 秒", "cues": ["先确认能从地面平稳拿起并放回整根杠铃。", "双手正握，脚踩稳，膝微屈，髋向后移，保持背部稳定。", "把杠拉向下腹，肘向后移，再慢慢伸臂。组间把杠放稳。"], "mistake": "靠起身甩杠、耸肩，或为了够地而弓腰。", "domestic": {"platform": "B站", "videoId": "BV1XV4y1d7Jo", "duration": 75, "aspectRatio": "9 / 16", "credit": "gorgort", "title": "一分钟保姆级杠铃划船教学", "note": "双手共握一根杠铃。看清髋后移和拉肘的路径；训练时按自己能控制的总重量记录。", "page": "https://www.bilibili.com/video/BV1XV4y1d7Jo/", "embed": "https://player.bilibili.com/player.html?bvid=BV1XV4y1d7Jo&page=1&autoplay=0"}, "note": "双手共握一根杠铃。看清髋后移和拉肘的路径；训练时按自己能控制的总重量记录。", "morning": {"required": ["杠铃"], "sets": 1, "reps": 8}}, {"id": "crunch", "name": "仰卧卷腹", "onlineOnly": true, "group": "A", "english": "Abdominal crunch", "muscles": "腹直肌", "load": "徒手", "start": "1 组 × 8 次", "plan": "动作稳定后可增加到 1 组 × 10–12 次", "breath": "卷起时呼气，缓慢放回时吸气", "tempo": "卷起约 1–2 秒，放回约 2 秒", "cues": ["仰卧屈膝，脚掌踩地，双手轻放胸前。", "呼气收腹，让肩胛骨微微离垫，腰背贴垫。", "吸气慢慢放回，头颈保持放松。"], "mistake": "用手拉头、甩动上身或一路坐到直立。", "domestic": {"platform": "B站", "videoId": "BV1GS4y1f7Z9", "duration": 160, "aspectRatio": "16 / 9", "credit": "Steve不是美队", "title": "仰卧卷腹动作教学", "note": "重点看肩胛骨离地的幅度和头颈位置，按晨练表先做徒手 1 组 × 8 次。", "page": "https://www.bilibili.com/video/BV1GS4y1f7Z9/", "embed": "https://player.bilibili.com/player.html?bvid=BV1GS4y1f7Z9&page=1&autoplay=0"}, "note": "重点看肩胛骨离地的幅度和头颈位置，按晨练表先做徒手 1 组 × 8 次。", "morning": {"required": ["瑜伽垫"], "sets": 1, "reps": 8}}, {"id": "bridge", "name": "臀桥", "source": "Women's Health South Africa", "status": "downloaded", "bytes": 779604, "duration": 2.168833, "width": 720, "height": 720, "codec": "h264", "conversion": "H.264 MP4, max 960x720; audio removed; no motion edits", "group": "B", "english": "Glute bridge", "muscles": "臀部、大腿后侧", "load": "徒手，双脚踩地", "start": "1–2 组 × 10 次", "plan": "2 组 × 10–20 次", "breath": "抬髋呼气，下放吸气", "tempo": "抬起约 1–2 秒，顶部停 1 秒，下放约 2 秒", "cues": ["仰卧屈膝，脚掌平放，双脚约髋宽。", "脚掌压地、收紧臀部抬髋，到肩—髋—膝大致一线。", "肋骨不过度翻起，缓慢下放，不依靠腰部过度后弯。"], "mistake": "把髋顶得过高变成顶腰、用头颈撑地、脚跟滑动。", "note": "原始示范只有约 2 秒，是循环短片。请按中文提示放慢到每次约 5 秒，不跟原片速度做。", "domestic": {"platform": "B站", "videoId": "BV1DF411472w", "duration": 87, "aspectRatio": "16 / 9", "credit": "言鼎动作学苑 · 张丹玥系列", "title": "臀桥训练中的两个注意点", "note": "先学习徒手地面臀桥，重点看脚的位置、髋伸展与腰部稳定。不要为了顶得更高而过度后弯腰部；起步不加重量。", "page": "https://www.bilibili.com/video/BV1DF411472w/", "embed": "https://player.bilibili.com/player.html?bvid=BV1DF411472w&page=1&autoplay=0", "verifiedOn": "2026-10-31"}, "morning": {"required": ["瑜伽垫"], "sets": 2, "reps": 10}}, {"id": "deadbug", "name": "死虫式", "source": "SMH Renew", "status": "downloaded", "bytes": 72084363, "duration": 107.950776, "width": 960, "height": 540, "codec": "h264", "conversion": "H.264 MP4, max 960x720; audio removed; no motion edits", "group": "B", "english": "Dead bug", "muscles": "腹部、躯干抗伸展稳定", "load": "徒手，不加哑铃", "start": "1–2 组 × 每侧 4–6 次", "plan": "2 组 × 每侧 6–10 次", "breath": "伸出对侧手脚时缓慢呼气，收回时吸气", "tempo": "伸展约 2–3 秒，收回约 2 秒", "cues": ["仰卧，髋膝约 90°，双手指向上；腰部保持稳定、贴近垫面。", "一侧手臂与对侧腿慢慢伸出，在腰背不拱起的范围内移动。", "回到起点后换边；太难就先只做交替脚跟点地。"], "mistake": "腰明显拱离垫面、为了手脚碰地牺牲躯干稳定、屏住呼吸。", "note": "这是较长的真人讲解示范，画面有英文提示。本地版去掉原声，按右侧中文要点学习；两侧各做一次，不合算成一侧。", "domestic": {"platform": "抖音", "videoId": "7640444102115848121", "duration": 27.211995, "credit": "咖男_运动生活", "title": "死虫式动作教学", "note": "只参考死虫式的摆位与对侧手脚伸展，腰部不拱起。太难就缩小幅度或先做脚跟点地；本页不采用原视频标签中的局部瘦身或治疗暗示。", "page": "https://www.douyin.com/video/7640444102115848121", "embed": "https://open.douyin.com/player/video?vid=7640444102115848121&autoplay=0", "verifiedOn": "2026-10-31"}, "morning": {"required": ["瑜伽垫"], "sets": 1, "reps": 4}}]</script>
+<script id="data" type="application/json">[{"id": "bodyweight-squat", "name": "徒手深蹲", "onlineOnly": true, "group": "A", "english": "Bodyweight squat", "muscles": "大腿前侧、臀部", "load": "徒手", "start": "1–2 组 × 8 次", "plan": "熟练后可做 2 组 × 10–12 次", "breath": "下蹲吸气，站起呼气", "tempo": "下蹲约 2 秒，站起约 1–2 秒", "cues": ["双脚约肩宽，脚尖自然略朝外，全脚掌踩稳。", "屈髋屈膝向下坐，膝盖沿脚尖方向移动。", "在脚跟接地、身体稳定的范围内下蹲，再蹬地站起。"], "mistake": "脚跟抬起、膝盖内扣、借弹力快速起身。", "domestic": {"platform": "B站", "videoId": "BV1Y24y1a7fB", "duration": 169, "aspectRatio": "16 / 9", "credit": "Summer喻_", "title": "自重深蹲", "note": "参考徒手蹲起的路径和站姿，按晨练表做组数，蹲到脚跟能踩稳的深度。", "page": "https://www.bilibili.com/video/BV1Y24y1a7fB/", "embed": "https://player.bilibili.com/player.html?bvid=BV1Y24y1a7fB&page=1&autoplay=0"}, "note": "参考徒手蹲起的路径和站姿，按晨练表做组数，蹲到脚跟能踩稳的深度。", "morning": {"required": [], "sets": 2, "reps": 8}}, {"id": "pushup", "name": "俯卧撑", "source": "Parker Racquet Club / Evolution Physical Therapy", "unavailable_source": {"url": "https://experiencelife.lifetime.life/wp-content/uploads/2025/05/pushup-ja25.mp4", "reason": "HTTP 403"}, "status": "downloaded", "bytes": 8649640, "duration": 14.160015, "width": 960, "height": 540, "codec": "h264", "conversion": "H.264 MP4, max 960x720; audio removed; no motion edits", "group": "A/B", "english": "Push-up", "muscles": "胸部、肱三头肌、躯干稳定", "load": "徒手，可双膝着垫", "start": "1–2 组 × 6–8 次", "plan": "稳定后做 2 组 × 8–12 次", "breath": "下降吸气，推起呼气", "tempo": "下降约 2 秒，推起约 1–2 秒", "cues": ["双手略宽于肩，头、躯干和腿保持一条稳定直线。", "肘斜向后弯曲，身体整体下降，不用下巴去够地。", "身体整体推回。标准版太难时双膝着垫，让膝、髋、肩保持一线。"], "mistake": "腰下塌、臀部先起、肘完全向两边张开、做到动作散架。", "note": "本地片示范地面俯卧撑。起步时可以双膝着垫，从膝到肩保持一线。", "domestic": {"platform": "B站", "videoId": "BV1sM41197pk", "duration": 63, "aspectRatio": "16 / 9", "credit": "自律研哥哥", "title": "新手进阶俯卧撑保姆级教学", "note": "视频讲解地面俯卧撑。需要降低难度时双膝着垫，让膝、髋和肩保持一线，随推起呼气。", "page": "https://www.bilibili.com/video/BV1sM41197pk/", "embed": "https://player.bilibili.com/player.html?bvid=BV1sM41197pk&page=1&autoplay=0", "verifiedOn": "2026-10-31"}, "morning": {"required": ["瑜伽垫"], "sets": 2, "reps": 6}}, {"id": "double-row", "name": "双哑铃俯身划船", "onlineOnly": true, "group": "A/B", "english": "Bent-over dumbbell row", "muscles": "上背、背阔肌、肱二头肌", "load": "从每只最轻可用重量试起", "start": "1 组 × 8 次", "plan": "动作稳定后做 2 组 × 8 次", "breath": "拉起时呼气，放下时吸气", "tempo": "拉起约 1 秒，下放约 2 秒", "cues": ["两手各握一只重量相同的哑铃，脚踩稳，膝盖微屈。", "髋向后移，背部平稳，让双手自然垂在肩下。", "双肘向身后拉，哑铃靠近腰侧，再缓慢放下。"], "mistake": "耸肩、甩动躯干，或用抬头和挺腰带动重量。", "domestic": {"platform": "B站", "videoId": "BV1R4421S7M8", "duration": 78, "aspectRatio": "16 / 9", "credit": "跟练健身Online", "title": "哑铃俯身双臂划船", "note": "两手各握一只哑铃，站姿双臂同时拉起。按每只哑铃的实际重量记录。", "page": "https://www.bilibili.com/video/BV1R4421S7M8/", "embed": "https://player.bilibili.com/player.html?bvid=BV1R4421S7M8&page=1&autoplay=0"}, "note": "两手各握一只哑铃，站姿双臂同时拉起。按每只哑铃的实际重量记录。", "morning": {"required": ["哑铃"], "sets": 1, "reps": 8}}, {"id": "barbell-row", "name": "杠铃俯身划船", "onlineOnly": true, "group": "A/B", "english": "Barbell bent-over row", "muscles": "上背、背阔肌、肱二头肌", "load": "填入能控制的实重（含杆、固定件和两端配重）", "start": "1 组 × 8 次", "plan": "动作稳定后可做 2 组 × 8 次", "breath": "拉向腹部时呼气，放下时吸气", "tempo": "拉起约 1 秒，控制下放约 2 秒", "cues": ["先确认能从地面平稳拿起并放回整根杠铃。", "双手正握，脚踩稳，膝微屈，髋向后移，保持背部稳定。", "把杠拉向下腹，肘向后移，再慢慢伸臂。组间把杠放稳。"], "mistake": "靠起身甩杠、耸肩，或为了够地而弓腰。", "domestic": {"platform": "B站", "videoId": "BV1XV4y1d7Jo", "duration": 75, "aspectRatio": "9 / 16", "credit": "gorgort", "title": "一分钟保姆级杠铃划船教学", "note": "双手共握一根杠铃。看清髋后移和拉肘的路径；训练时按自己能控制的总重量记录。", "page": "https://www.bilibili.com/video/BV1XV4y1d7Jo/", "embed": "https://player.bilibili.com/player.html?bvid=BV1XV4y1d7Jo&page=1&autoplay=0"}, "note": "双手共握一根杠铃。看清髋后移和拉肘的路径；训练时按自己能控制的总重量记录。", "morning": {"required": ["杠铃"], "sets": 1, "reps": 8}}, {"id": "crunch", "name": "仰卧卷腹", "onlineOnly": true, "group": "A", "english": "Abdominal crunch", "muscles": "腹直肌", "load": "徒手", "start": "1 组 × 8 次", "plan": "动作稳定后可增加到 1 组 × 10–12 次", "breath": "卷起时呼气，缓慢放回时吸气", "tempo": "卷起约 1–2 秒，放回约 2 秒", "cues": ["仰卧屈膝，脚掌踩地，双手轻放胸前。", "呼气收腹，让肩胛骨微微离垫，腰背贴垫。", "吸气慢慢放回，头颈保持放松。"], "mistake": "用手拉头、甩动上身或一路坐到直立。", "domestic": {"platform": "B站", "videoId": "BV1GS4y1f7Z9", "duration": 160, "aspectRatio": "16 / 9", "credit": "Steve不是美队", "title": "仰卧卷腹动作教学", "note": "重点看肩胛骨离地的幅度和头颈位置，按晨练表先做徒手 1 组 × 8 次。", "page": "https://www.bilibili.com/video/BV1GS4y1f7Z9/", "embed": "https://player.bilibili.com/player.html?bvid=BV1GS4y1f7Z9&page=1&autoplay=0"}, "note": "重点看肩胛骨离地的幅度和头颈位置，按晨练表先做徒手 1 组 × 8 次。", "morning": {"required": ["瑜伽垫"], "sets": 1, "reps": 8}}, {"id": "bridge", "name": "臀桥", "source": "Women's Health South Africa", "status": "downloaded", "bytes": 779604, "duration": 2.168833, "width": 720, "height": 720, "codec": "h264", "conversion": "H.264 MP4, max 960x720; audio removed; no motion edits", "group": "B", "english": "Glute bridge", "muscles": "臀部、大腿后侧", "load": "徒手，双脚踩地", "start": "1–2 组 × 10 次", "plan": "2 组 × 10–20 次", "breath": "抬髋呼气，下放吸气", "tempo": "抬起约 1–2 秒，顶部停 1 秒，下放约 2 秒", "cues": ["仰卧屈膝，脚掌平放，双脚约髋宽。", "脚掌压地、收紧臀部抬髋，到肩—髋—膝大致一线。", "肋骨不过度翻起，缓慢下放，不依靠腰部过度后弯。"], "mistake": "把髋顶得过高变成顶腰、用头颈撑地、脚跟滑动。", "note": "原始示范只有约 2 秒，是循环短片。请按中文提示放慢到每次约 5 秒，不跟原片速度做。", "domestic": {"platform": "B站", "videoId": "BV1DF411472w", "duration": 87, "aspectRatio": "16 / 9", "credit": "言鼎动作学苑 · 张丹玥系列", "title": "臀桥训练中的两个注意点", "note": "先学习徒手地面臀桥，重点看脚的位置、髋伸展与腰部稳定。不要为了顶得更高而过度后弯腰部；起步不加重量。", "page": "https://www.bilibili.com/video/BV1DF411472w/", "embed": "https://player.bilibili.com/player.html?bvid=BV1DF411472w&page=1&autoplay=0", "verifiedOn": "2026-10-31"}, "morning": {"required": ["瑜伽垫"], "sets": 2, "reps": 10}}, {"id": "deadbug", "name": "死虫式", "source": "SMH Renew", "status": "downloaded", "bytes": 72084363, "duration": 107.950776, "width": 960, "height": 540, "codec": "h264", "conversion": "H.264 MP4, max 960x720; audio removed; no motion edits", "group": "B", "english": "Dead bug", "muscles": "腹部、躯干抗伸展稳定", "load": "徒手，不加哑铃", "start": "1–2 组 × 每侧 4–6 次", "plan": "2 组 × 每侧 6–10 次", "breath": "伸出对侧手脚时缓慢呼气，收回时吸气", "tempo": "伸展约 2–3 秒，收回约 2 秒", "cues": ["仰卧，髋膝约 90°，双手指向上；腰部保持稳定、贴近垫面。", "一侧手臂与对侧腿慢慢伸出，在腰背不拱起的范围内移动。", "回到起点后换边；太难就先只做交替脚跟点地。"], "mistake": "腰明显拱离垫面、为了手脚碰地牺牲躯干稳定、屏住呼吸。", "note": "这是较长的真人讲解示范，画面有英文提示。本地版去掉原声，按右侧中文要点学习；两侧各做一次，不合算成一侧。", "domestic": {"platform": "抖音", "videoId": "7640444102115848121", "duration": 27.211995, "credit": "咖男_运动生活", "title": "死虫式动作教学", "note": "只参考死虫式的摆位与对侧手脚伸展，腰部不拱起。太难就缩小幅度或先做脚跟点地；本页不采用原视频标签中的局部瘦身或治疗暗示。", "page": "https://www.douyin.com/video/7640444102115848121", "embed": "https://open.douyin.com/player/video?vid=7640444102115848121&autoplay=0", "verifiedOn": "2026-10-31"}, "morning": {"required": ["瑜伽垫"], "sets": 1, "reps": 4}}]</script>
 <script id="nutrition-foods" type="application/json">[
   {
     "id": "egg",
@@ -1099,20 +1099,25 @@ td:first-child { white-space: nowrap; color: var(--accent); }
   }
 ]</script>
 <script>window.guideInitialHash = location.hash; window.guideStatic = true;</script>
-<script>window.morningSessions = {"A": ["bodyweight-squat", "pushup", "barbell-row", "crunch"], "B": ["bridge", "pushup", "barbell-row", "deadbug"]};</script>
+<script>window.morningSessions = {"A": ["bodyweight-squat", "pushup", "double-row", "barbell-row", "crunch"], "B": ["bridge", "pushup", "double-row", "barbell-row", "deadbug"]};</script>
 <script>(() => {
   const key = 'home-guide-barbell-row-kg-v1';
   const catalog = new Map(JSON.parse(document.getElementById('data').textContent).map(item => [item.id, item]));
   const field = document.getElementById('bar-kg');
+  const mode = document.getElementById('row-mode');
+  let selected = 'double-row';
   let barKg = 0;
   try {
     const saved = Number(localStorage.getItem(key));
-    if (saved > 0 && saved <= 100) barKg = saved;
+    if (saved > 0 && saved <= 100) {
+      selected = localStorage.getItem('home-guide-row-mode') || 'barbell-row';
+      barKg = saved;
+    }
   } catch { /* The form also works for this visit without storage. */ }
 
   function session(day) {
     return (window.morningSessions[day] || []).map(id => catalog.get(id))
-      .filter(item => item.morning && (!item.morning.required.includes('杠铃') || barKg > 0));
+      .filter(item => item.morning && (!['double-row','barbell-row'].includes(item.id) || (item.id === selected && barKg > 0)));
   }
   window.morningPlan = {session, get barKg() { return barKg; }};
 
@@ -1127,22 +1132,32 @@ td:first-child { white-space: nowrap; color: var(--accent); }
         link.href = '#' + item.id;
         link.dataset.lessonLink = '';
         name.textContent = item.name;
-        const load = item.morning.required.includes('杠铃') ? '总重 ' + barKg + ' kg' : '徒手';
+        const load = item.id === 'double-row' ? '每只 ' + barKg + ' kg' : item.id === 'barbell-row' ? '总重 ' + barKg + ' kg' : '徒手';
         dose.textContent = load + ' · ' + item.morning.sets + ' 组 × ' + (item.id === 'deadbug' ? '每侧 ' : '') + item.morning.reps + ' 次';
         link.append(name, dose);
         li.append(link);
         list.append(li);
       }
     }
-    document.getElementById('bar-summary').textContent = barKg ? '已加入 · ' + barKg + ' kg' : '可选 · 尚未加入';
-    document.getElementById('bar-save').textContent = barKg ? '更新总重' : '加入划船';
+    document.getElementById('bar-summary').textContent = barKg ? (selected === 'double-row' ? '已加入 · 每只 ' : '已加入 · 总重 ') + barKg + ' kg' : '可选 · 尚未加入';
+    document.getElementById('bar-save').textContent = barKg ? '更新设置' : '加入划船';
     document.getElementById('bar-clear').hidden = !barKg;
-    field.value = barKg || '';
+    mode.value = selected;
+    setUnit();
   }
+  function setUnit() {
+    const dumbbell = mode.value === 'double-row';
+    document.getElementById('row-unit').textContent = dumbbell ? '每只哑铃实重（kg）' : '组合杠铃总重（kg）';
+    field.max = dumbbell ? 10 : Math.max(20, selected === mode.value ? barKg : 0);
+    field.value = mode.value === selected && barKg ? barKg : '';
+  }
+  mode.addEventListener('change', setUnit);
   function update(value) {
+    selected = mode.value;
     barKg = value;
     let message = value ? '已加入 A、B 日。' : '已从 A、B 日移出。';
     try {
+      localStorage.setItem('home-guide-row-mode', selected);
       if (value) localStorage.setItem(key, String(value));
       else localStorage.removeItem(key);
     } catch { message += '本次设置仅在当前页面有效。'; }
@@ -1237,7 +1252,7 @@ function select(id, updateHash = true) {
   }
   active = item.id;
   for (const key of ['name', 'english', 'note', 'load', 'start', 'plan', 'mistake', 'breath', 'tempo', 'muscles']) text(key, item[key]);
-  text('group', item.morning ? (item.id === 'barbell-row' ? '可选 · 杠铃' : `${item.group} 训练`) : '旧版动作');
+  text('group', item.morning ? (item.id === 'double-row' ? '可选 · 哑铃' : item.id === 'barbell-row' ? '可选 · 杠铃' : `${item.group} 训练`) : '旧版动作');
   text('mobile-current', `${item.group} 训练 · ${item.name}`);
   const cues = document.getElementById('cues');
   cues.replaceChildren();
@@ -1598,14 +1613,14 @@ document.getElementById('morning-plan').addEventListener('click', event => {
     const saved=state.training?.date===today()&&state.training.group===group?state.training.entries:[];
     for(const e of window.morningPlan.session(group)){
       const {sets,reps} = e.morning;
-      const bar = e.id === 'barbell-row';
-      const kg = bar ? window.morningPlan.barKg : 0, kgLabel = bar ? '杠铃总重 / kg' : '额外负重 / kg';
+      const bar = ['double-row','barbell-row'].includes(e.id);
+      const kg = bar ? window.morningPlan.barKg : 0, kgLabel = e.id === 'double-row' ? '每只哑铃 / kg' : bar ? '杠铃总重 / kg' : '额外负重 / kg';
       const prior=(saved||[]).find(x=>x.id===e.id);
       const row=node('div','training-entry');row.dataset.exercise=e.id;row.append(node('h4','',e.name));
       if(e.id==='side-plank')row.append(node('p','','每侧保持，单位为秒；其余动作按次数填写。'));
       else if(['row','deadbug','split-squat'].includes(e.id))row.append(node('p','','次数按每侧填写。'));
       const fields=node('div','training-fields');
-      for(const [name,label,value,max,step] of [['sets','组数',sets,6,1],['reps',e.id==='side-plank'?'每侧 / 秒':'次数',reps,e.id==='side-plank'?120:40,1],['kg',kgLabel,kg,100,.01]]){
+      for(const [name,label,value,max,step] of [['sets','组数',sets,6,1],['reps',e.id==='side-plank'?'每侧 / 秒':'次数',reps,e.id==='side-plank'?120:40,1],['kg',kgLabel,kg,e.id==='double-row'?10:100,.01]]){
         const l=node('label','',label),input=node('input');input.type='number';input.min=name==='kg'?'0':'1';input.max=String(max);input.step=String(step);input.value=String(name==='kg' ? kg : (prior?.[name]??value));input.disabled=name==='kg'&&!bar;input.dataset.field=name;
         input.setAttribute('aria-label',`${e.name} ${label}`);l.append(input);fields.append(l);
       }
@@ -1613,7 +1628,7 @@ document.getElementById('morning-plan').addEventListener('click', event => {
     }
     byId('training-completed').checked=Boolean(state.training?.date===today()&&state.training.group===group&&state.training.completed);
     byId('training-completed').disabled=staticGuide||group==='rest';
-    byId('training-hint').textContent=group==='rest'?'今天不记录力量训练。休息日仍需正常吃饭并保持蛋白质。':group==='custom'?'可仅记录时长与感受；当天的动作明细不是生成菜单的必填项。':'明细沿用晨练表。徒手的额外负重为 0 kg，杠铃填写实际总重。';
+    byId('training-hint').textContent=group==='rest'?'今天不记录力量训练。休息日仍需正常吃饭并保持蛋白质。':group==='custom'?'可仅记录时长与感受；当天的动作明细不是生成菜单的必填项。':'明细沿用晨练表。徒手的额外负重为 0 kg，哑铃填写每只重量，杠铃填写总重。';
   }
   trainingRows();
   window.addEventListener('morning-plan-changed', trainingRows);
